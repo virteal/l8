@@ -29,7 +29,7 @@
   },
   "scripts": {
     "postinstall": "ln -s ../. node_modules/l8 || true",
-    "test": "node test/parole.js && mocha test/boxon.js -R spec && promises-aplus-tests test/promise.js && node test/suite.js && node test/actor.js && node test/node.js && node test/fbf-stale-wakeup.js && node test/water-fbf.js && node test/signal-fbf.js && node test/semaphore-fbf.js && node test/mutex-fbf.js && node test/lock-fbf.js && node test/boxon-fbf.js && node test/parole-fbf.js && node test/aggregate-fbf.js && node test/stop-because-fbf.js && node test/defer-fbf.js && node test/call-fbf.js && node test/countdown-fbf.js && node test/queue-fbf.js && node test/rendezvous-fbf.js",
+    "test": "node test/parole.js && mocha test/boxon.js -R spec && promises-aplus-tests test/promise.js && node test/suite.js && node test/actor.js && node test/node.js && node test/fbf-stale-wakeup.js && node test/wait-lifetime-fbf.js && node test/water-fbf.js && node test/signal-fbf.js && node test/semaphore-fbf.js && node test/mutex-fbf.js && node test/lock-fbf.js && node test/boxon-fbf.js && node test/parole-fbf.js && node test/aggregate-fbf.js && node test/stop-because-fbf.js && node test/defer-fbf.js && node test/call-fbf.js && node test/countdown-fbf.js && node test/queue-fbf.js && node test/rendezvous-fbf.js",
     "build:browser-test": "esbuild test/suite.js --bundle --platform=browser --define:global=globalThis --external:util --outfile=l8_browser_test_suite.js"
   },
   "repository": {
